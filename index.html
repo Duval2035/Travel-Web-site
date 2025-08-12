@@ -5,18 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Visit and travel anywhere</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>
     
 </head>
 <body>
     <div class="header">
-        <nav>
+        <nav id="navBar">
             <img src="Images/travel logo.jpeg" class="logo">
             <ul class="nav-links">
-                <li><a href="#">Popular places</a></li>
+                <li><a href="#"  class=" ">Popular places</a></li>
                 <li><a href="#">Travel Outside</a></li>
                 <li><a href="#">Online packages</a></li>
             </ul>
             <a href="#" class="register-btn">Register Now</a>
+            <i class="fas fa-bars" onclick="togglebtn()" ></i>
         </nav>
         <div class="container">
             <h1>Find your next destination!!</h1>
@@ -160,8 +162,24 @@
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem perspiciatis mollitia quisquam, vero quibusdam, quaerat eveniet veniam, reprehenderit fuga ipsa repellendus natus consequatur. Harum commodi, hic velit magni ipsam aspernatur!</p>
 
        </div>
-
+       <div class="footer">
+          <a href="https://facebook.com/"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://youtube.com/"><i class="fab fa-youtube"></i></a>
+          <a href="https://twitter.com/"><i class="fab fa-twitter"></i></a>
+          <a href="https://linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://instagram.com/"><i class="fab fa-instagram"></i></a>
+          <hr>
+          <p>Copyright @ 2025, Travel website</p>
+       </div>
 
     </div>
+
+    <script>
+      var  navBar = document.getElementById("navBar");
+
+      function togglebtn(){
+        navBar.classList.toggle("hidemenu")
+      }
+    </script>
 </body>
 </html>
